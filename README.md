@@ -29,10 +29,10 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Expand **State Vector**, then apply the gates below. You'll see that a gate can change the qubit's direction without changing the displayed probabilities.
 
-| Action | Where the vector points | Pr(\|0⟩) | Pr(\|1⟩) |
+| Action | Bloch coordinates (X, Y, Z) | Pr(\|0⟩) | Pr(\|1⟩) |
 | --- | --- | ---: | ---: |
-| Reset | North pole (+Z) | 100% | 0% |
-| Apply Hadamard (H) | Equator (+X) | 50% | 50% |
-| Apply Pauli-Z (Z) | Opposite side of the equator (−X) | 50% | 50% |
+| Reset | (0.588, 0.741, −0.323) | 33.8% | 66.2% |
+| Apply Hadamard (H) | (−0.323, −0.741, 0.588) | 79.4% | 20.6% |
+| Apply Pauli-Z (Z) | (0.323, 0.741, 0.588) | 79.4% | 20.6% |
 
-There is no automated test suite. For a quick manual check, reset again and apply Pauli-X twice. The first click should take the state to `|1⟩`, and the second should return it to `|0⟩`.
+There is no automated test suite. For a quick manual check, reset again and apply Pauli-X twice. The first click should swap the two probabilities, and the second should restore them and return the vector to its starting position.
